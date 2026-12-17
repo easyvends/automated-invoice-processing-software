@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://automated-invoice-processing-software.vercel.app/sitemap.xml
